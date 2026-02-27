@@ -1,1 +1,30 @@
+# --- Dependências (Vendor) ---
 /vendor/
+/node_modules/
+
+# --- Arquivos Sensíveis/Variáveis de Ambiente ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# --- Arquivos de Configuração IDE/Editor ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Arquivos do Sistema Operacional ---
+.DS_Store
+Thumbs.db
+
+# --- Logs e Arquivos Temporários ---
+*.log
+/storage/*.key
+/bootstrap/cache/
+.tmp/
+/build/
+/dist/
