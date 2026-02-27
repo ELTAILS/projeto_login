@@ -19,7 +19,7 @@ $pagesController = new PagesController;
 
 switch($url) {
     //Paginas
-    case '/':
+    case '':
         $pagesController->pageResgistrar();
         break;
     case 'login':

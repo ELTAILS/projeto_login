@@ -9,7 +9,7 @@ final class Conexao {
     private PDO $pdo;
 
     public function __construct() {
-        $host = 'mysql;host=localhost;dbname=login_wagner;charset=utf8mb4';
+        $host = 'mysql:host=localhost;dbname=login_wagner;charset=utf8mb4';
         $username = 'root';
         $password = '';
         $options = [
@@ -21,7 +21,7 @@ final class Conexao {
         try {
             $this->pdo = new PDO($host, $username, $password, $options);
         } catch (PDOException $e) {
-            throw new PDOException("Erro na conexão com o banco de dados");
+            throw new PDOException("Erro na conexão com o banco de dados!");
         }
 
     }
