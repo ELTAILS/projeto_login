@@ -1,3 +1,14 @@
+<?php
+    if (session_status() !== PHP_SESSION_ACTIVE) {
+        session_start();
+    }
+
+    $isGuest = empty($_SESSION['usuario_id']);
+    $displayName = $isGuest ? 'Convidado' : ($_SESSION['usuario_nome'] ?? '');
+    $displayEmail = $isGuest ? 'Não registrado' : ($_SESSION['usuario_email'] ?? '');
+    $displayPassword = $isGuest ? 'Não disponível' : '●●●●●●●●';
+?>
+
 <div class="container home-container">
     <div class="home-content">
         <!-- Seção de Informações do Usuário -->
@@ -12,17 +23,17 @@
             <div class="user-details">
                 <div class="detail-item">
                     <label class="detail-label">Nome:</label>
-                    <p class="detail-value" id="userNameDisplay">Convidado</p>
+                    <p class="detail-value" id="userNameDisplay"><?= htmlspecialchars($displayName) ?></p>
                 </div>
 
                 <div class="detail-item">
                     <label class="detail-label">Email:</label>
-                    <p class="detail-value" id="userEmailDisplay">Não registrado</p>
+                    <p class="detail-value" id="userEmailDisplay"><?= htmlspecialchars($displayEmail) ?></p>
                 </div>
 
                 <div class="detail-item">
                     <label class="detail-label">Senha:</label>
-                    <p class="detail-value" id="userPasswordDisplay">●●●●●●●●</p>
+                    <p class="detail-value" id="userPasswordDisplay"><?= htmlspecialchars($displayPassword) ?></p>
                 </div>
 
                 <button class="home-button logout-button" onclick="window.location.href='deslogarUsuario'">
@@ -34,7 +45,7 @@
         <!-- Seção de Atualizar Informações -->
         <div class="update-form-section">
             <h3 class="form-title">Atualizar Informações</h3>
-            <?php if(isset($_SESSION['usuario'])): ?>
+            <?php if(!$isGuest): ?>
             <form class="update-form" id="updateForm">
                 <!-- Campo Nome -->
                 <!-- id: nomeHome - para consumir API JS de validação e envio -->
@@ -111,3 +122,5 @@
         </div>
     </div>
 </div>
+
+<script src="<?= BASE_URL ?>assets/js/editarRegistro.js"></script>

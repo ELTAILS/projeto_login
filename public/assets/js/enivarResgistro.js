@@ -1,6 +1,5 @@
 document.getElementById('registerForm').addEventListener('submit', function(e) {
-    
-    e.defaultPrevented();
+    e.preventDefault();
     const nomeRegistro = document.getElementById('nomeRegistro').value;
     const emailRegistro = document.getElementById('emailRegistro').value;
     const senhaRegistro = document.getElementById('senhaRegistro').value;
@@ -17,7 +16,10 @@ document.getElementById('registerForm').addEventListener('submit', function(e) {
             senha: senhaRegistro, 
             email: emailRegistro
         })
-    }).then(response => response.json())
+    }).then(response => {
+        if (!response.ok) throw new Error('Falha no servidor');
+        return response.json();
+    })
     .then(data =>{
         alert('Cadastro realizado com sucesso!');
         window.location.href = url;

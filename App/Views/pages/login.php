@@ -60,4 +60,4 @@
     </div>
 </div>
 
-<script src="assets/js/enviarLogin"></script>
+<script src="assets/js/enviarLogin.js"></script>

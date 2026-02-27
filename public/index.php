@@ -41,6 +41,12 @@ switch($url) {
     case 'deslogarUsuario':
         $usuarioController->deslogarUsuario();
         break;
+    case 'atualizarUsuario':
+        $usuarioController->atualizarUsuario();
+        break;
+    case 'atualizarSenha':
+        $usuarioController->atualizarSenha();
+        break;
     default:
         $pagesController->erro();
         break;

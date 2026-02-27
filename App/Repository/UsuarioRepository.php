@@ -7,13 +7,14 @@ use PDO;
 class UsuarioRepository {
     public function __construct(private PDO $pdo){}
     
-    public function criarUsuaio(string $nome, string $email, string $senha): void {
+    public function criarUsuario(string $nome, string $email, string $senha): int {
         $sql = "INSERT INTO usuarios (nome, email, senha) VALUES (:nome, :email, :senha)";
         $stmt = $this->pdo->prepare($sql);
         $stmt->bindValue(':nome', $nome);
         $stmt->bindValue(':email', $email);
         $stmt->bindValue(':senha', $senha);
         $stmt->execute();
+        return (int) $this->pdo->lastInsertId();
     }
 
     public function buscarPorEmail(string $email): ?array {
