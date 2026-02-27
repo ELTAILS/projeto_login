@@ -21,11 +21,4 @@
         </div>
     </header>
 
-    <!-- Caixa de Aviso -->
-    <div class="container mt-4">
-        <div class="alert alert-warning alert-dismissible fade show" role="alert">
-            <i class="fas fa-exclamation-triangle me-2"></i>
-            <strong>Aviso:</strong> Não coloque informações reais neste site. Este é um site de demonstração de login. Todas as informações fornecidas são apenas para fins educacionais.
-            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-        </div>
-    </div>
+    <main>

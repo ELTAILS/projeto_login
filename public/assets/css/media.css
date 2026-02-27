@@ -91,3 +91,452 @@
         font-size: 12px;
     }
 }
+
+/* Erro Page Media Queries */
+@media (max-width: 768px) {
+    .error-container {
+        min-height: 55vh;
+        padding: 30px 15px;
+    }
+
+    .error-content {
+        padding: 40px 30px;
+    }
+
+    .error-icon {
+        font-size: 70px;
+        margin-bottom: 15px;
+    }
+
+    .error-title {
+        font-size: 26px;
+        margin-bottom: 12px;
+    }
+
+    .error-description {
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    .btn-action {
+        padding: 10px 25px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .error-container {
+        min-height: 50vh;
+        padding: 20px 10px;
+    }
+
+    .error-content {
+        padding: 30px 20px;
+        border-radius: 8px;
+    }
+
+    .error-icon {
+        font-size: 60px;
+        margin-bottom: 12px;
+    }
+
+    .error-title {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .error-description {
+        font-size: 14px;
+        margin-bottom: 18px;
+    }
+
+    .alert-custom {
+        margin-bottom: 25px;
+        font-size: 14px;
+    }
+
+    .error-actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .btn-action {
+        padding: 10px 20px;
+        font-size: 14px;
+        width: 100%;
+    }
+}
+
+/* Autenticação Media Queries */
+@media (max-width: 768px) {
+    .auth-container {
+        min-height: 65vh;
+        padding: 30px 15px;
+    }
+
+    .auth-wrapper {
+        padding: 40px 30px;
+        border-radius: 12px;
+    }
+
+    .auth-icon {
+        font-size: 60px;
+        margin-bottom: 20px;
+    }
+
+    .auth-title {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+
+    .auth-form {
+        gap: 18px;
+    }
+
+    .form-options {
+        margin: 8px 0 18px 0;
+        flex-direction: column;
+        gap: 12px;
+        align-items: flex-start;
+    }
+
+    .forgot-password,
+    .auth-link {
+        font-size: 13px;
+    }
+
+    .auth-button {
+        padding: 12px 25px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .auth-container {
+        min-height: 60vh;
+        padding: 20px 10px;
+    }
+
+    .auth-wrapper {
+        padding: 30px 20px;
+        border-radius: 10px;
+        max-width: 100%;
+    }
+
+    .auth-icon {
+        font-size: 50px;
+        margin-bottom: 15px;
+    }
+
+    .auth-title {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    .auth-form {
+        gap: 16px;
+    }
+
+    .input-wrapper {
+        padding: 8px 0;
+    }
+
+    .input-icon {
+        font-size: 16px;
+        margin-right: 10px;
+    }
+
+    .auth-input {
+        font-size: 14px;
+        padding: 4px 0;
+    }
+
+    .form-group {
+        margin-bottom: 5px;
+    }
+
+    .form-options {
+        margin: 5px 0 16px 0;
+        font-size: 13px;
+    }
+
+    .checkbox-input {
+        width: 16px;
+        height: 16px;
+        margin-right: 6px;
+    }
+
+    .remember-me {
+        font-size: 13px;
+    }
+
+    .forgot-password,
+    .auth-link {
+        font-size: 12px;
+    }
+
+    .auth-button {
+        padding: 11px 20px;
+        font-size: 14px;
+        margin-top: 8px;
+        letter-spacing: 0.5px;
+    }
+
+    .auth-footer {
+        margin-top: 20px;
+        padding-top: 15px;
+    }
+
+    .auth-footer p {
+        font-size: 13px;
+    }
+}
+
+/* Recuperação de Senha Media Queries */
+@media (max-width: 768px) {
+    .recovery-description {
+        font-size: 14px;
+        margin-bottom: 18px;
+    }
+
+    .alert-recovery {
+        margin-bottom: 22px;
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 576px) {
+    .recovery-description {
+        font-size: 13px;
+        margin-bottom: 15px;
+    }
+
+    .alert-recovery {
+        margin-bottom: 20px;
+        padding: 10px 12px;
+        font-size: 11px;
+        line-height: 1.4;
+    }
+}
+
+/* Home Page Media Queries */
+@media (max-width: 1024px) {
+    .home-content {
+        gap: 25px;
+    }
+
+    .user-info-section {
+        padding: 25px;
+    }
+
+    .update-form-section {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .home-container {
+        padding: 30px 15px;
+        min-height: auto;
+    }
+
+    .home-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .user-header {
+        margin-bottom: 20px;
+        padding-bottom: 15px;
+    }
+
+    .user-avatar {
+        font-size: 70px;
+        margin-bottom: 12px;
+    }
+
+    .user-welcome {
+        font-size: 20px;
+    }
+
+    .user-details {
+        gap: 15px;
+    }
+
+    .detail-item {
+        padding: 12px;
+    }
+
+    .detail-label {
+        font-size: 11px;
+    }
+
+    .detail-value {
+        font-size: 15px;
+    }
+
+    .form-title {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .form-group-home {
+        margin-bottom: 18px;
+    }
+
+    .form-label-home {
+        font-size: 13px;
+        margin-bottom: 6px;
+    }
+
+    .input-wrapper-home {
+        padding: 9px 10px;
+    }
+
+    .input-home {
+        font-size: 13px;
+        margin-left: 8px;
+    }
+
+    .form-actions {
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .home-button {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .logout-button {
+        margin-top: 12px;
+    }
+
+    .guest-message {
+        padding: 15px;
+        margin-top: 15px;
+    }
+
+    .guest-message i {
+        font-size: 35px;
+        margin-bottom: 12px;
+    }
+
+    .guest-message p {
+        margin-bottom: 12px;
+        font-size: 14px;
+    }
+
+    .guest-actions {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .home-container {
+        padding: 20px 10px;
+    }
+
+    .home-content {
+        gap: 15px;
+    }
+
+    .user-info-section {
+        padding: 20px;
+    }
+
+    .update-form-section {
+        padding: 20px;
+    }
+
+    .user-avatar {
+        font-size: 60px;
+        margin-bottom: 10px;
+    }
+
+    .user-welcome {
+        font-size: 18px;
+    }
+
+    .user-details {
+        gap: 12px;
+    }
+
+    .detail-item {
+        padding: 10px;
+        border-left-width: 3px;
+    }
+
+    .detail-label {
+        font-size: 10px;
+        margin-bottom: 4px;
+    }
+
+    .detail-value {
+        font-size: 14px;
+    }
+
+    .form-title {
+        font-size: 18px;
+        margin-bottom: 18px;
+    }
+
+    .form-group-home {
+        margin-bottom: 16px;
+    }
+
+    .form-label-home {
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+
+    .input-wrapper-home {
+        padding: 8px 10px;
+    }
+
+    .input-home {
+        font-size: 13px;
+        margin-left: 8px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 18px;
+    }
+
+    .home-button {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .logout-button {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .guest-message {
+        padding: 12px;
+        margin-top: 12px;
+    }
+
+    .guest-message i {
+        font-size: 30px;
+        margin-bottom: 10px;
+    }
+
+    .guest-message p {
+        margin-bottom: 10px;
+        font-size: 13px;
+    }
+
+    .guest-actions {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .guest-actions a {
+        width: 100%;
+    }
+}

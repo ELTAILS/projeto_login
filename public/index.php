@@ -3,7 +3,7 @@
 use App\Controllers\PagesController;
 use App\Controllers\UsuarioController;
 
-header('BASE_URL', "/projetos/projeto_login/public/");
+define('BASE_URL', "/projetos/projeto_login/public/");
 
 if(session_status() === PHP_SESSION_NONE){
     session_start();
