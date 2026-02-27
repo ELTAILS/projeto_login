@@ -24,4 +24,8 @@ final class PagesController {
     public function esqueceuSenha(): void {
         $this->reader('novaSenha');
     }
+
+    public function erro(): void {
+        $this->reader('erro');
+    }
 }
