@@ -25,7 +25,7 @@
                     <p class="detail-value" id="userPasswordDisplay">●●●●●●●●</p>
                 </div>
 
-                <button class="home-button logout-button" onclick="window.location.href='logout'">
+                <button class="home-button logout-button" onclick="window.location.href='deslogarUsuario'">
                     <i class="fas fa-sign-out-alt me-2"></i>Deslogar
                 </button>
             </div>
@@ -99,7 +99,7 @@
                 <p>Você está navegando como visitante. Registre-se ou faça login para atualizar seu perfil.</p>
                 
                 <div class="guest-actions">
-                    <a href="registrar" class="home-button register-button">
+                    <a href="<?= BASE_URL ?>" class="home-button register-button">
                         <i class="fas fa-user-plus me-2"></i>Registrar
                     </a>
                     <a href="login" class="home-button login-button">

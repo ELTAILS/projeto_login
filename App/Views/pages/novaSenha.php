@@ -36,6 +36,19 @@
                 </div>
             </div>
 
+            <div class="form-group">
+                <div class="input-wrapper">
+                    <i class="fas fa-lock input-icon"></i>
+                    <input 
+                        type="password" 
+                        id="novaSenha" 
+                        class="auth-input" 
+                        placeholder="Digite sua nova Senha"
+                        required
+                    >
+                </div>
+            </div>
+
             <!-- Botão Recuperar -->
             <button type="submit" class="auth-button">RECUPERAR SENHA</button>
         </form>
@@ -44,7 +57,7 @@
         <div class="auth-footer">
             <p>
                 <a href="login" class="auth-link">Voltar para Login</a> | 
-                <a href="registrar" class="auth-link">Criar Nova Conta</a>
+                <a href="<?= BASE_URL ?>" class="auth-link">Criar Nova Conta</a>
             </p>
         </div>
     </div>

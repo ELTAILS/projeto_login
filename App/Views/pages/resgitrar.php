@@ -64,21 +64,6 @@
                 </div>
             </div>
 
-            <!-- Campo Confirmar Senha -->
-            <!-- id: confirmarSenha - para consumir API JS de validação e envio -->
-            <div class="form-group">
-                <div class="input-wrapper">
-                    <i class="fas fa-lock input-icon"></i>
-                    <input 
-                        type="password" 
-                        id="confirmarSenha" 
-                        class="auth-input" 
-                        placeholder="Confirmar Senha"
-                        required
-                    >
-                </div>
-            </div>
-
             <!-- Termos de Uso -->
             <div class="form-options">
                 <label class="remember-me">
@@ -101,3 +86,5 @@
         </div>
     </div>
 </div>
+
+<script src="assets/js/enivarResgistro.js"></script>
